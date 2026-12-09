@@ -10,6 +10,8 @@ Copy that link and paste it into WiiM Home or VLC. The phone or speaker must be 
 
 This build is portable: one file, `Eaglio.exe`. Download it and double-click it. There is nothing to install, and nothing is added to Windows "Installed apps". You do not install .NET. The file is large (about 70 MB) because the .NET runtime is inside it. To remove Eaglio, close it and delete the file.
 
+<img width="521" height="567" alt="eaglio1" src="https://github.com/user-attachments/assets/dde97e05-6929-480e-b077-85157ca810a5" />
+
 ## Requirements
 
 - Windows 10 version 2004 (May 2020) or later, or Windows 11
